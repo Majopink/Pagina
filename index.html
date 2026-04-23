@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frames</title>
+</head>
+
+<frameset rows="120,*">
+    
+    <!-- ENCABEZADO -->
+    <frame src="encabezado.html" name="frmsuperior">
+
+    <!-- CONTENIDO -->
+    <frameset cols="200,*">
+        
+        <!-- MENÚ IZQUIERDA -->
+        <frame src="izquierda.html" name="frmizquierda">
+
+        <!-- DONDE SE ABREN LAS PÁGINAS -->
+        <frame src="soylobo.html" name="frmcuerpo">
+
+    </frameset>
+
+<noframes>
+<body bgcolor="#D9C7B9">
+    Tu navegador no soporta frames
+</body>
+</noframes>
+
+</frameset>
+
+</html>
